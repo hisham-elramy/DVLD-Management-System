@@ -1,0 +1,95 @@
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# SQL Server backup files
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Publish output
+publish/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Test Results
+TestResults/
+
+# Auto-generated files
+Generated_Code/
+
+# Application local data
+data.txt
+
+# Images cache
+*.cache
+
+# Deployment
+*.publishsettings
+
+# OS generated files
+.DS_Store
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+# Entity Framework
+*.edmx.diagram
+
+# Backup & old files
+*.bak
+*.old
+*.backup
+
+# Temporary database files
+*.dbmdl
+
+# Azure
+*.azurePubxml
+
+# Local history
+.localhistory/
+
+# SQL scripts output
+*.sqlproj.user
