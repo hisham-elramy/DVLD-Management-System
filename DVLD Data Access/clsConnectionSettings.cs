@@ -9,6 +9,6 @@ namespace DVLD_DataAccess
 {
     public class clsConnectionSettings
     {
-        public static String Connection = "YOUR_CONNECTION_STRING";
+        public static string Connection = "YOUR_CONNECTION_STRING";
     }
 }
